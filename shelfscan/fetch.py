@@ -29,7 +29,7 @@ from urllib.parse import urlparse
 from urllib.robotparser import RobotFileParser
 
 USER_AGENT = (
-    "shelfscan/0.1 (+https://github.com/yashrajsingh/shelfscan) "
+    "shelfscan/0.1 (+https://github.com/yashrajsingh1065-boop/shelfscan) "
     "public catalogue reader"
 )
 
