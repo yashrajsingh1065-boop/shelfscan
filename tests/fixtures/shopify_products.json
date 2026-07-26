@@ -1,0 +1,88 @@
+{
+  "products": [
+    {
+      "id": 811001,
+      "title": "Halden Wool Blazer — Midnight Navy",
+      "handle": "halden-wool-blazer-navy",
+      "published_at": "2026-02-11T09:30:00+00:00",
+      "body_html": "<p>Half-canvassed blazer in a 250g merino wool. Notch lapel.</p>",
+      "tags": "Tailoring, Blazer, AW26, Wool",
+      "images": [
+        {"src": "https://cdn.example/halden-navy-1.jpg"},
+        {"src": "https://cdn.example/halden-navy-2.jpg"}
+      ],
+      "variants": [
+        {"id": 1, "sku": "HAL-NVY-38", "option1": "38", "option2": "Midnight Navy",
+         "price": "289.00", "compare_at_price": "365.00", "available": true},
+        {"id": 2, "sku": "HAL-NVY-40", "option1": "40", "option2": "Midnight Navy",
+         "price": "289.00", "compare_at_price": "365.00", "available": false},
+        {"id": 3, "sku": "HAL-NVY-42", "option1": "42", "option2": "Midnight Navy",
+         "price": "289.00", "compare_at_price": "365.00", "available": true},
+        {"id": 4, "sku": "HAL-NVY-44", "option1": "44", "option2": "Midnight Navy",
+         "price": "289.00", "compare_at_price": "365.00", "available": false}
+      ]
+    },
+    {
+      "id": 811002,
+      "title": "Ashcombe Oxford Shirt",
+      "handle": "ashcombe-oxford-shirt",
+      "published_at": "2026-01-04T11:00:00+00:00",
+      "body_html": "<p>Two-fold 100s cotton oxford, button-down collar.</p>",
+      "tags": ["Shirts", "Cotton", "Core"],
+      "images": [{"src": "https://cdn.example/ashcombe-white.jpg"}],
+      "variants": [
+        {"id": 11, "sku": "ASH-WHT-S", "option1": "S", "option2": "Optic White",
+         "price": "89.00", "compare_at_price": null, "available": true},
+        {"id": 12, "sku": "ASH-WHT-M", "option1": "M", "option2": "Optic White",
+         "price": "89.00", "compare_at_price": null, "available": true},
+        {"id": 13, "sku": "ASH-WHT-L", "option1": "L", "option2": "Optic White",
+         "price": "89.00", "compare_at_price": null, "available": true}
+      ]
+    },
+    {
+      "id": 811003,
+      "title": "Corran Cashmere Scarf",
+      "handle": "corran-cashmere-scarf",
+      "published_at": "2025-11-20T08:00:00+00:00",
+      "body_html": "<p>Woven in Scotland from pure cashmere.</p>",
+      "tags": "Accessories, Scarf, Cashmere",
+      "images": [{"src": "https://cdn.example/corran-charcoal.jpg"}],
+      "variants": [
+        {"id": 21, "sku": "COR-CHR-OS", "option1": "One Size", "option2": "Charcoal",
+         "price": "145.00", "compare_at_price": "195.00", "available": true}
+      ]
+    },
+    {
+      "id": 811004,
+      "title": "Tolland Silk Tie — Burgundy",
+      "handle": "tolland-silk-tie-burgundy",
+      "published_at": "2026-03-02T10:15:00+00:00",
+      "body_html": "<p>7cm blade, woven mulberry silk.</p>",
+      "tags": "Accessories, Ties, Silk",
+      "images": [{"src": "https://cdn.example/tolland-burgundy.jpg"}],
+      "variants": [
+        {"id": 31, "sku": "TOL-BUR-OS", "option1": "One Size", "option2": "Burgundy",
+         "price": "69.00", "compare_at_price": null, "available": true}
+      ]
+    },
+    {
+      "id": 811005,
+      "title": "Marrick Leather Derby",
+      "handle": "marrick-leather-derby",
+      "published_at": "2026-02-25T14:00:00+00:00",
+      "body_html": "<p>Goodyear-welted derby in calf leather.</p>",
+      "tags": "Footwear, Shoes, Leather",
+      "images": [{"src": "https://cdn.example/marrick-brown.jpg"}],
+      "variants": [
+        {"id": 41, "sku": "MAR-BRN-7", "option1": "UK 7", "option2": "Cognac",
+         "price": "310.00", "compare_at_price": null, "available": false},
+        {"id": 42, "sku": "MAR-BRN-8", "option1": "UK 8", "option2": "Cognac",
+         "price": "310.00", "compare_at_price": null, "available": true},
+        {"id": 43, "sku": "MAR-BRN-9", "option1": "UK 9", "option2": "Cognac",
+         "price": "310.00", "compare_at_price": null, "available": false},
+        {"id": 44, "sku": "MAR-BRN-10", "option1": "UK 10", "option2": "Cognac",
+         "price": "310.00", "compare_at_price": null, "available": false}
+      ]
+    }
+  ]
+}

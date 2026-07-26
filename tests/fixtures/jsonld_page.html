@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Aldworth — Outerwear</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Strathaven Wool Overcoat",
+        "url": "https://aldworth.example/products/strathaven-wool-overcoat",
+        "sku": "STR-CHR",
+        "color": "Charcoal",
+        "material": "Wool",
+        "description": "Double-faced wool overcoat, full length.",
+        "image": ["https://cdn.aldworth.example/strathaven-1.jpg"],
+        "brand": {"@type": "Brand", "name": "Aldworth"},
+        "offers": {
+          "@type": "Offer",
+          "price": "540.00",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Kelmarsh Quilted Gilet",
+        "url": "https://aldworth.example/products/kelmarsh-quilted-gilet",
+        "sku": "KEL-OLV",
+        "color": "Olive",
+        "description": "Lightweight quilted gilet with a stand collar.",
+        "image": "https://cdn.aldworth.example/kelmarsh-1.jpg",
+        "offers": {
+          "@type": "AggregateOffer",
+          "lowPrice": "165.00",
+          "highPrice": "220.00",
+          "priceCurrency": "GBP",
+          "availability": "InStock"
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">{ this block is deliberately malformed </script>
+  <script type="application/ld+json">
+  [{
+    "@type": "Product",
+    "name": "Penhale Waxed Cotton Jacket",
+    "url": "https://aldworth.example/products/penhale-waxed-jacket",
+    "sku": "PEN-BRN",
+    "color": "Tobacco",
+    "description": "Waxed cotton jacket with corduroy collar.",
+    "offers": [
+      {"@type": "Offer", "price": "295.00", "availability": "https://schema.org/OutOfStock"}
+    ]
+  }]
+  </script>
+</head>
+<body><h1>Outerwear</h1></body>
+</html>

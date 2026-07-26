@@ -1,0 +1,34 @@
+# Copy to sources.yaml and point at storefronts you have a reason to read.
+# rate_limit is seconds between requests to that host; robots.txt is honoured
+# on top of it, and a declared Crawl-delay always wins if it is longer.
+
+sources:
+  - brand: Example Shopify Store
+    url: https://example-shop.myshopify.com
+    adapter: shopify
+    currency: GBP
+    rate_limit: 1.5
+
+  - brand: Example WooCommerce Store
+    url: https://example-woo.test
+    adapter: woocommerce
+    currency: GBP
+    rate_limit: 2.0
+
+  - brand: Example Bespoke Store
+    url: https://example-bespoke.test/collections/all
+    adapter: jsonld
+    currency: GBP
+    rate_limit: 2.0
+    options:
+      listing_urls:
+        - https://example-bespoke.test/collections/all?page=1
+        - https://example-bespoke.test/collections/all?page=2
+
+  - brand: Example Listing Only
+    url: https://example-listing.test
+    adapter: html_listing
+    enabled: false
+    options:
+      card_class: product-tile
+      price_class: price

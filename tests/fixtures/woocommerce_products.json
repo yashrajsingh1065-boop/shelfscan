@@ -1,0 +1,59 @@
+[
+  {
+    "id": 4401,
+    "name": "Ravensworth Linen Jacket",
+    "slug": "ravensworth-linen-jacket",
+    "permalink": "https://ferrers.example/product/ravensworth-linen-jacket",
+    "short_description": "<p>Unstructured jacket in Irish linen.</p>",
+    "is_in_stock": true,
+    "prices": {
+      "price": "24500",
+      "regular_price": "31000",
+      "currency_code": "GBP",
+      "currency_minor_unit": 2
+    },
+    "images": [{"src": "https://cdn.ferrers.example/ravensworth-sand.jpg"}],
+    "attributes": [
+      {"name": "Size", "terms": [{"name": "38"}, {"name": "40"}, {"name": "42"}]},
+      {"name": "Colour", "terms": [{"name": "Sand"}]}
+    ]
+  },
+  {
+    "id": 4402,
+    "name": "Wetherby Merino Jumper",
+    "slug": "wetherby-merino-jumper",
+    "permalink": "https://ferrers.example/product/wetherby-merino-jumper",
+    "short_description": "<p>Fine-gauge merino crew neck.</p>",
+    "is_in_stock": true,
+    "prices": {
+      "price": "9900",
+      "regular_price": "9900",
+      "currency_code": "GBP",
+      "currency_minor_unit": 2
+    },
+    "images": [{"src": "https://cdn.ferrers.example/wetherby-forest.jpg"}],
+    "attributes": [
+      {"name": "Size", "terms": [{"name": "S"}, {"name": "M"}, {"name": "L"}, {"name": "XL"}]},
+      {"name": "Color", "terms": [{"name": "Forest Green"}]}
+    ]
+  },
+  {
+    "id": 4403,
+    "name": "Baxby Cotton Chino",
+    "slug": "baxby-cotton-chino",
+    "permalink": "https://ferrers.example/product/baxby-cotton-chino",
+    "short_description": "<p>Garment-dyed cotton twill chino.</p>",
+    "is_in_stock": false,
+    "prices": {
+      "price": "7500",
+      "regular_price": "11000",
+      "currency_code": "GBP",
+      "currency_minor_unit": 2
+    },
+    "images": [{"src": "https://cdn.ferrers.example/baxby-stone.jpg"}],
+    "attributes": [
+      {"name": "Waist", "terms": [{"name": "30"}, {"name": "32"}, {"name": "34"}]},
+      {"name": "Colour", "terms": [{"name": "Stone"}]}
+    ]
+  }
+]
